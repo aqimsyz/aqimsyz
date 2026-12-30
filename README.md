@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  I’m an <strong>Information Systems Management student</strong> who builds responsive web apps.<br>
-  I design the screens people use and the databases that keep everything connected.
+ I’m an **Information Systems Management student** who enjoys exploring web development, UI/UX design and data analytics.  
+Currently learning, building small projects and improving my skills along the way.
 </p>
 
 <p align="center">

@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/aqimsyz-mobile.svg">
-    <img width="100%" src="./assets/aqimsyz.svg" alt="Syazwan Aqim (AQIMSYZ) · Information Systems Management · Web development, UI/UX and data analytics">
+    <img width="100%" src="./assets/aqimsyz.svg" alt="(AQIMSYZ) · Information Systems Management · Web development, UI/UX and data analytics">
   </picture>
 </p>
 

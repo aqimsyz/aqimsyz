@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
- I’m an **Information Systems Management student** who enjoys exploring web development, UI/UX design and data analytics.  
+ I’m an Information Systems Management student who enjoys exploring web development, UI/UX design and data analytics.  
 Currently learning, building small projects and improving my skills along the way.
 </p>
 

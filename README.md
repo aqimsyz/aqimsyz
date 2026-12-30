@@ -7,7 +7,7 @@
 <br>
 
 <p>
-Final-year <b>Information Systems Management</b> student<br>
+<b>Information Systems Management</b> student<br>
 focused on building clean, responsive and functional websites.
 </p>
 

@@ -1,46 +1,48 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=AQIMSYZ&fontSize=55&fontAlignY=38&animation=fadeIn&fontColor=ffffff&desc=Information%20Systems%20Management&descAlignY=58&descSize=18"/>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&center=true&vCenter=true&width=600&lines=Building+Web+Experiences+%F0%9F%92%BB;Turning+Ideas+Into+Digital+Solutions;Always+Learning.+Always+Building." />
-
-<br>
-
-<p>
-<b>Information Systems Management</b> student<br>
-focused on building clean, responsive and functional websites.
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/aqimsyz-mobile.svg">
+    <img width="100%" src="./assets/aqimsyz.svg" alt="Syazwan Aqim (AQIMSYZ) · Information Systems Management · Web development, UI/UX and data analytics">
+  </picture>
 </p>
 
-<br>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,figma,git,github,vscode" />
-
-<br><br>
-
-<h3>✦ What I Do</h3>
-
-<p>
-🌐 Web Development &nbsp;•&nbsp;
-🎨 UI/UX &nbsp;•&nbsp;
-📊 Data Analytics
+<p align="center">
+  I’m an <strong>Information Systems Management student</strong> who builds responsive web apps.<br>
+  I design the screens people use and the databases that keep everything connected.
 </p>
 
-<br><br>
+<p align="center">
+  <a href="https://github.com/aqimsyz/personal-website"><strong>Portfolio code</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/aqimsyz?tab=repositories"><strong>All repositories</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/aqimsyazwan"><strong>LinkedIn</strong></a>
+</p>
 
-<h3>🐍 My Contribution Journey</h3>
+<h3 align="center">Selected projects</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aqimsyz/aqimsyz/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aqimsyz/aqimsyz/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/aqimsyz/aqimsyz/output/github-contribution-grid-snake.svg">
-</picture>
+<p align="center">
+  <a href="https://github.com/aqimsyz/Pawhaven-Pet-Daycare-Management-System"><img width="358" src="./assets/pawhaven.svg" alt="PawHaven · Pet daycare bookings, payments and daily care records · PHP and MySQL"></a>
+  <a href="https://github.com/aqimsyz/Farme-Grocery-Market-System"><img width="358" src="./assets/farme.svg" alt="Farmé · Team project for online grocery orders, stock control and reporting · CakePHP and MySQL"></a>
+</p>
 
-<br><br>
+<h3 align="center">My toolkit</h3>
 
-<h3>
-  <code>Think → Design → Build → Improve.</code>
-</h3>
+<p align="center">
+  <img width="358" src="./assets/development.svg" alt="HTML, CSS, JavaScript, PHP, MySQL and Supabase">
+  <img width="358" src="./assets/tools.svg" alt="Figma, VS Code, Git, GitHub, Cloudflare and Tableau">
+</p>
 
-</div>
+<h3 align="center">Contribution journey</h3>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=footer"/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aqimsyz/aqimsyz/output/github-contribution-grid-snake-dark.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/aqimsyz/aqimsyz/output/github-contribution-grid-snake.svg" alt="Animated snake following my GitHub contributions">
+  </picture>
+</p>
+
+<p align="center">
+  <img width="100%" src="./assets/footer.svg" alt="Think → Design → Build → Improve.">
+</p>
+
+<!-- Technology logos adapted from https://github.com/gilbarbara/logos. Trademarks belong to their respective owners. Contribution animation by https://github.com/Platane/snk. -->
